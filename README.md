@@ -37,7 +37,3 @@ The **Todo List App** is a user-friendly and interactive web application designe
 - HTML
 - CSS
 - JavaScript
-
-## License
-
-This project is licensed under the MIT License.
