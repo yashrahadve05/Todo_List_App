@@ -33,7 +33,3 @@ A simple and interactive Todo List application built with JavaScript.
 - HTML
 - CSS
 - JavaScript
-
-## License
-
-This project is licensed under the MIT License.
