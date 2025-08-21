@@ -2,6 +2,10 @@
 
 A simple and interactive Todo List application built with JavaScript.
 
+## Description
+
+The **Todo List App** is a user-friendly and interactive web application designed to help you manage your daily tasks efficiently. With features like adding, editing, completing, and deleting tasks, it ensures that you stay organized and productive. The app leverages modern web technologies such as HTML, CSS, and JavaScript, and uses `localStorage` to save your tasks persistently, so your data remains intact even after refreshing the browser. Whether you're planning your day or tracking your goals, this app provides a simple yet effective solution for task management.
+
 ## Features
 
 - Add new tasks
